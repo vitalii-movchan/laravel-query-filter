@@ -1,0 +1,20 @@
+{
+  "name": "laravel/query-filter",
+  "type": "project",
+  "require": {
+    "php": "^8.2",
+    "illuminate/database": "^12.36"
+  },
+  "autoload": {
+    "psr-4": {
+      "Laravel\\Database\\": "src/"
+    }
+  },
+  "minimum-stability": "dev",
+  "prefer-stable": true,
+  "config": {
+    "allow-plugins": {
+      "php-http/discovery": true
+    }
+  }
+}
